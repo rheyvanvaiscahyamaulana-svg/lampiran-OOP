@@ -1,0 +1,5 @@
+LAPORAN KENDARAAN TERPARKIR
+===========================
+AB1,Mobil,3
+RI1,Mobil,6
+AB123D,Motor,5
